@@ -2,8 +2,6 @@ import { ArrowRight, Play } from "lucide-react";
 import { Counter } from "./Counter";
 
 export function Hero() {
-  // floating particles
-  const particles = Array.from({ length: 18 });
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden pt-24">
       {/* Layer 1: background image */}
@@ -32,23 +30,6 @@ export function Hero() {
       />
       {/* Layer 4: grid */}
       <div className="absolute inset-0 grid-pattern opacity-60" />
-
-      {/* Particles */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        {particles.map((_, i) => (
-          <span
-            key={i}
-            className="absolute w-1 h-1 rounded-full bg-[var(--gold)] animate-drift"
-            style={{
-              left: `${(i * 53) % 100}%`,
-              bottom: `-10px`,
-              animationDuration: `${12 + (i % 7) * 2}s`,
-              animationDelay: `${(i % 6) * 1.5}s`,
-              opacity: 0.5,
-            }}
-          />
-        ))}
-      </div>
 
       <div className="relative z-10 max-w-[1280px] mx-auto px-6 lg:px-10 w-full py-20">
         <div className="max-w-[720px]">
